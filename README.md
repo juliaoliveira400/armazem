@@ -42,6 +42,5 @@ src/test/            (testes JUnit do modelo)
 | Composição | `Armazem`→`Endereco`, `Pedido`→`ItemPedido` |
 | Agregação | `Armazem`→`Produto`, `ItemPedido`→`Produto`, `Pedido`→`Cliente`/`Armazem`, `GerenteArmazem`→`Armazem` |
 
-## UML
-Arquivo `docs/diagrama.puml`. Renderize em https://www.plantuml.com/plantuml ou com a extensão PlantUML do VS Code, e exporte a imagem para a entrega.
+
 
